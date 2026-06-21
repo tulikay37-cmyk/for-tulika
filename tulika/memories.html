@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Memories | Tulika & Jayant ❤️</title>
+  <meta name="description" content="A curated gallery and timeline of our most beautiful memories together.">
+  
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="page-memories">
+
+  <!-- Page Transition Overlay -->
+  <div class="page-transition-overlay"></div>
+
+  <!-- Floating Hearts Background -->
+  <div id="hearts-container"></div>
+
+  <!-- Header & Navigation Bar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Tulika & Jayant</a>
+    
+    <ul class="nav-links">
+      <li><a href="index.html">Welcome</a></li>
+      <li><a href="memories.html">Memories</a></li>
+      <li><a href="letter.html">Love Letter</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+    </ul>
+
+    <!-- Audio Sync Controls -->
+    <div class="audio-controller">
+      <div class="soundwave" title="Toggle Music">
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+      </div>
+      <button class="audio-btn" aria-label="Toggle Music" title="Toggle Music">
+        <i class="fas fa-music"></i>
+      </button>
+    </div>
+
+    <button class="hamburger" aria-label="Toggle Navigation Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1 class="section-title">Our Beautiful Journey</h1>
+    <p class="section-subtitle">Every moment with you is a treasure</p>
+  </header>
+
+  <!-- Masonry Gallery Section -->
+  <main class="gallery-wrapper">
+    <div class="masonry-grid">
+      <!-- Gallery items are dynamically loaded via script.js -->
+    </div>
+  </main>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-btn lightbox-close" aria-label="Close Lightbox" title="Close"><i class="fas fa-times"></i></button>
+    <button class="lightbox-btn lightbox-prev" aria-label="Previous Image" title="Previous"><i class="fas fa-chevron-left"></i></button>
+    
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img">
+      <div class="lightbox-caption"></div>
+    </div>
+
+    <button class="lightbox-btn lightbox-next" aria-label="Next Image" title="Next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- Memory Timeline Section -->
+  <section class="timeline-section">
+    <header class="page-header" style="padding-top: 0; margin-bottom: 70px;">
+      <h2 class="section-title" style="font-size: 2.2rem;">Our Timeline</h2>
+      <p class="section-subtitle">Milestones we wrote in our stars</p>
+    </header>
+
+    <div class="timeline-line"></div>
+
+    <!-- Timeline Items -->
+    <div style="display: flex; flex-direction: column;">
+      
+      <!-- item 1 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass-container">
+          <span class="timeline-date">Phase 1</span>
+          <h3>First Conversation ❤️</h3>
+          <p>It started with a simple chat, an unexpected spark that ignited our souls. Neither of us knew that this simple conversation would mark the beginning of our forever.</p>
+        </div>
+      </div>
+
+      <!-- item 2 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass-container">
+          <span class="timeline-date">Phase 2</span>
+          <h3>Became Close 💕</h3>
+          <p>Late night conversations, sharing secrets, laughing at inside jokes, and realizing that we fit into each other's lives like missing pieces. Our friendship grew deeper every day.</p>
+        </div>
+      </div>
+
+      <!-- item 3 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass-container">
+          <span class="timeline-date">Phase 3</span>
+          <h3>Relationship Started 🌹</h3>
+          <p>With hearts full of hope and eyes full of dreams, we took the leap of faith and made our bond official. A promise to stand by each other and navigate life hand in hand.</p>
+        </div>
+      </div>
+
+      <!-- item 4 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass-container">
+          <span class="timeline-date">Phase 4</span>
+          <h3>Countless Memories 💌</h3>
+          <p>Trips, dates, overcoming life's hurdles, laughing through struggles, and understanding each other's quirks. Every photo in our gallery tells a story of love and growth.</p>
+        </div>
+      </div>
+
+      <!-- item 5 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass-container">
+          <span class="timeline-date">Phase 5</span>
+          <h3>4 Beautiful Years ❤️</h3>
+          <p>Four incredible years of loving you. Through all the smiles and tears, misunderstandings and make-ups, our love has only grown stronger. Here's to us, and the lifetime ahead.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA to Letter -->
+    <div style="text-align: center; margin-top: 50px;">
+      <a href="letter.html" class="btn-premium">
+        <span>Read My Heart</span>
+        <i class="fas fa-envelope-open-text"></i>
+      </a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

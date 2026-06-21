@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter For Tulika | From Jayant ❤️</title>
+  <meta name="description" content="An emotional love letter and sincere apology from Jayant to Tulika.">
+  
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="page-letter">
+
+  <!-- Page Transition Overlay -->
+  <div class="page-transition-overlay"></div>
+
+  <!-- Floating Hearts Background -->
+  <div id="hearts-container"></div>
+
+  <!-- Header & Navigation Bar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Tulika & Jayant</a>
+    
+    <ul class="nav-links">
+      <li><a href="index.html">Welcome</a></li>
+      <li><a href="memories.html">Memories</a></li>
+      <li><a href="letter.html">Love Letter</a></li>
+      <li><a href="surprise.html">Surprise</a></li>
+    </ul>
+
+    <!-- Audio Sync Controls -->
+    <div class="audio-controller">
+      <div class="soundwave" title="Toggle Music">
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+      </div>
+      <button class="audio-btn" aria-label="Toggle Music" title="Toggle Music">
+        <i class="fas fa-music"></i>
+      </button>
+    </div>
+
+    <button class="hamburger" aria-label="Toggle Navigation Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Letter Section -->
+  <main class="letter-wrapper">
+    <div class="letter-card glass-container">
+      
+      <!-- Glowing orbiting heart decorations -->
+      <div class="letter-glow-heart top-left"><i class="fas fa-heart"></i></div>
+      <div class="letter-glow-heart top-right"><i class="fas fa-heart-pulse"></i></div>
+      <div class="letter-glow-heart bottom-left"><i class="fas fa-heart-circle-bolt"></i></div>
+      <div class="letter-glow-heart bottom-right"><i class="fas fa-heart"></i></div>
+
+      <!-- Letter Content Header -->
+      <header class="letter-header">
+        <h1 class="letter-salutation">Dearest Tulika,</h1>
+        <div class="letter-divider"></div>
+      </header>
+
+      <!-- Typewriter Love Letter Body -->
+      <div class="letter-body">
+        <!-- Text injected letter-by-letter with pauses via script.js -->
+        <span class="cursor"></span>
+      </div>
+
+      <!-- Signature -->
+      <div class="letter-signature">
+        <p>Yours, </p>
+        <p style="font-size: 2.2rem; margin-top: 5px;">Jayant ❤️</p>
+      </div>
+
+      <!-- Letter Controls and CTA -->
+      <div class="letter-footer">
+        
+        <!-- Optional Background Music Toggle Button -->
+        <button class="btn-premium audio-btn" style="background: rgba(255, 117, 143, 0.12); border: 1px solid rgba(255, 117, 143, 0.4); margin-right: 15px; box-shadow: none;" title="Toggle BGM">
+          <i class="fas fa-music" style="margin-right: 8px;"></i>
+          <span>Toggle Music</span>
+        </button>
+
+        <a href="surprise.html" class="btn-premium">
+          <span>See The Stars</span>
+          <i class="fas fa-sparkles"></i>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
